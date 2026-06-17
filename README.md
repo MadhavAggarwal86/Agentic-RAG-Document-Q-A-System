@@ -1,4 +1,4 @@
-# Intelligent Document Intelligence Platform
+# Agentic RAG: Document Q\&A System
 
 An enterprise-grade Hybrid RAG (Retrieval-Augmented Generation) system designed for accurate, citation-backed document Q&A.
 
