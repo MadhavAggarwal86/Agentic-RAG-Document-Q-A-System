@@ -1,0 +1,11 @@
+# Virtual Environment
+may_seventeen_pr/
+# Node Modules
+node_modules/
+# Backend Temp/Data
+backend/temp_storage/
+chroma_data/
+# System/Build files
+.DS_Store
+.vscode/
+*.pyc
